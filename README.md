@@ -23,7 +23,7 @@ Uygulama dosyaları bilgisayarda işler ve uygulama içinden internete gönderme
 
 - PDF, PNG, JPG ve JPEG belgeleri tek tek veya klasörden ekleme
 - Belge türü, tarih, satıcı, VKN/TCKN, ara toplam, KDV ve genel toplam alanlarını çıkarma
-- Çıkarılan hücreleri düzenleme ve kaynak belgeyi açma
+- Çıkarılan hücreleri düzenleme, seçili kayıtları tablodan silme ve kaynak belgeyi açma
 - Excel uyumlu XLSX dışa aktarma
 - Eksik veya tutarsız alanlar için kontrol uyarıları
 

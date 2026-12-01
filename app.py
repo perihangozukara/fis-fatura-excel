@@ -18,7 +18,7 @@ from tkinter import filedialog, messagebox, ttk
 from xml.etree import ElementTree as ET
 
 APP_NAME = "FişFatura Excel"  # Change the product name here.
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 SUPPORTED = {".pdf", ".png", ".jpg", ".jpeg"}
 COLS = ["Durum", "Belge türü", "Tarih", "Firma / satıcı", "VKN / TCKN", "Ara toplam", "KDV", "Genel toplam", "Para birimi", "Kaynak dosya"]
 KEYS = ["status", "kind", "date", "vendor", "tax_id", "subtotal", "vat", "total", "currency", "source"]
@@ -220,6 +220,7 @@ class App(tk.Tk):
         ttk.Button(bar, text="Klasör ekle", command=self.choose_folder).pack(side="left", padx=(0, 8))
         self.retry_button=ttk.Button(bar, text="Se\u00e7ileni tekrar dene", command=self.retry_selected); self.retry_button.pack(side="left", padx=(0, 8)); self.retry_button.state(["disabled"])
         self.open_button=ttk.Button(bar, text="Belgeyi a\u00e7", command=self.open_selected); self.open_button.pack(side="left", padx=(0, 8)); self.open_button.state(["disabled"])
+        self.delete_button=ttk.Button(bar, text="Se\u00e7ileni sil", command=self.delete_selected); self.delete_button.pack(side="left", padx=(0, 8)); self.delete_button.state(["disabled"])
         self.export_button=ttk.Button(bar, text="Excel olu\u015ftur", command=self.export); self.export_button.pack(side="right"); self.export_button.state(["disabled"])
         self.status = tk.StringVar(value="PDF, PNG veya JPG/JPEG dosyaları ekleyin.")
         ttk.Label(self, textvariable=self.status, padding=(20, 5)).pack(fill="x")
@@ -237,6 +238,7 @@ class App(tk.Tk):
         self.tree.bind("<<TreeviewSelect>>", self.selection_changed)
         self.tree.bind("<Control-v>", lambda e: self.paste_cell())
         self.tree.bind("<Button-3>", lambda e: self.edit_cell(e))
+        self.tree.bind("<Delete>", lambda e: self.delete_selected())
 
     def choose_files(self):
         names = filedialog.askopenfilenames(title="Belgeleri seçin", filetypes=[("Desteklenen belgeler", "*.pdf *.png *.jpg *.jpeg")])
@@ -266,6 +268,7 @@ class App(tk.Tk):
         self.refresh(); self.process(jobs, ignored=ignored)
     def refresh_controls(self):
         self.export_button.state(["!disabled"] if self.rows and self.pending_count == 0 else ["disabled"])
+        self.update_retry_state()
 
     def process(self, paths, ignored=0):
         if not paths: return
@@ -298,6 +301,22 @@ class App(tk.Tk):
         bad = any(str(self.rows[int(i)]["status"]).startswith("Hata") for i in selected)
         self.retry_button.state(["!disabled"] if bad else ["disabled"])
         self.open_button.state(["!disabled"] if len(selected) == 1 else ["disabled"])
+        can_delete = bool(selected) and self.pending_count == 0
+        self.delete_button.state(["!disabled"] if can_delete else ["disabled"])
+
+    def delete_selected(self):
+        selected = sorted((int(i) for i in self.tree.selection()), reverse=True)
+        if not selected or self.pending_count:
+            return
+        count = len(selected)
+        if not messagebox.askyesno(APP_NAME, f"Se\u00e7ili {count} kay\u0131t tablodan silinsin mi? Kaynak belgeleriniz silinmez."):
+            return
+        for i in selected:
+            self.rows.pop(i)
+            self.paths.pop(i)
+        self.refresh()
+        self.refresh_controls()
+        self.status.set(f"{count} kay\u0131t tablodan silindi. Kaynak belgeler korundu.")
 
     def open_selected(self):
         selected = self.tree.selection()
@@ -319,7 +338,9 @@ class App(tk.Tk):
     def edit_cell(self, event):
         item = self.tree.identify_row(event.y); column = self.tree.identify_column(event.x)
         if not item or not column: return
-        ci = int(column[1:])-1; key = KEYS[ci]
+        ci = int(column[1:])-1
+        displayed = tuple(self.tree.cget("displaycolumns"))
+        key = displayed[ci] if ci < len(displayed) else KEYS[ci]
         if key == "source": return
         box = self.tree.bbox(item, column)
         if not box: return
@@ -331,7 +352,8 @@ class App(tk.Tk):
         sel=self.tree.selection()
         if not sel: return
         try:
-            col=self.tree.identify_column(self.tree.winfo_pointerx()-self.tree.winfo_rootx()); key=KEYS[int(col[1:])-1]
+            col=self.tree.identify_column(self.tree.winfo_pointerx()-self.tree.winfo_rootx()); ci=int(col[1:])-1
+            displayed=tuple(self.tree.cget("displaycolumns")); key=displayed[ci] if ci < len(displayed) else KEYS[ci]
             self.rows[int(sel[0])][key]=self.clipboard_get().strip(); self.refresh()
         except Exception: pass
     def export(self):
