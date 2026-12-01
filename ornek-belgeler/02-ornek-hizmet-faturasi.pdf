@@ -1,0 +1,179 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3315
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.094118 .196078 .294118 rg
+n 0 723.8898 595.2756 118 re f*
+1 1 1 rg
+BT /F2 22 Tf 26.4 TL ET
+BT 1 0 0 1 48 786.8898 Tm (FATURA) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 764.8898 Tm (SENTETIK TEST BELGESI - GERCEK FATURA DEGILDIR) Tj T* ET
+.788235 .901961 .905882 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 486.2556 787.8898 Tm (ORN-2026-002) Tj T* ET
+.141176 .215686 .27451 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 48 687.8898 Tm (MAVERA TEKNOLOJI AS) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.380392 .443137 .494118 rg
+BT 1 0 0 1 48 668.8898 Tm (Firma: MAVERA TEKNOLOJI AS) Tj T* ET
+BT 1 0 0 1 48 653.8898 Tm (VKN: 2345678901) Tj T* ET
+BT 1 0 0 1 48 638.8898 Tm (Tarih: 07/11/2026) Tj T* ET
+BT 1 0 0 1 48 623.8898 Tm (Belge No: ORN-2026-002) Tj T* ET
+.917647 .952941 .956863 rg
+n
+49 559.8898 m
+546.2756 559.8898 l
+550.1452 559.8898 553.2756 563.0202 553.2756 566.8898 c
+553.2756 610.8898 l
+553.2756 614.7594 550.1452 617.8898 546.2756 617.8898 c
+49 617.8898 l
+45.1304 617.8898 42 614.7594 42 610.8898 c
+42 566.8898 l
+42 563.0202 45.1304 559.8898 49 559.8898 c
+h
+f*
+.141176 .215686 .27451 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 56 596.8898 Tm (Belge bilgileri) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 56 579.8898 Tm (Firma: MAVERA TEKNOLOJI AS) Tj T* ET
+BT 1 0 0 1 465.7276 579.8898 Tm (VKN: 2345678901) Tj T* ET
+BT 1 0 0 1 56 565.8898 Tm (Tarih: 07/11/2026) Tj T* ET
+.094118 .196078 .294118 rg
+n 42 499.8898 511.2756 25 re f*
+1 1 1 rg
+BT /F2 9 Tf 10.8 TL ET
+BT 1 0 0 1 54 508.8898 Tm (Aciklama) Tj T* ET
+BT 1 0 0 1 395.2776 508.8898 Tm (Adet) Tj T* ET
+BT 1 0 0 1 433.7636 508.8898 Tm (Birim Fiyat) Tj T* ET
+BT 1 0 0 1 518.7756 508.8898 Tm (Tutar) Tj T* ET
+.141176 .215686 .27451 rg
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 54 478.8898 Tm (Teknik destek hizmeti) Tj T* ET
+BT 1 0 0 1 410.2716 478.8898 Tm (1) Tj T* ET
+BT 1 0 0 1 445.2476 478.8898 Tm (1.800,50) Tj T* ET
+BT 1 0 0 1 506.2476 478.8898 Tm (1.800,50) Tj T* ET
+.862745 .894118 .913725 RG
+n 48 470.8898 m 547.2756 470.8898 l S
+BT 1 0 0 1 54 453.8898 Tm (Yazilim kurulumu) Tj T* ET
+BT 1 0 0 1 410.2716 453.8898 Tm (1) Tj T* ET
+BT 1 0 0 1 452.7536 453.8898 Tm (650,00) Tj T* ET
+BT 1 0 0 1 513.7536 453.8898 Tm (650,00) Tj T* ET
+.862745 .894118 .913725 RG
+n 48 445.8898 m 547.2756 445.8898 l S
+.141176 .215686 .27451 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 385.8156 408.8898 Tm (Ara Toplam:) Tj T* ET
+BT 1 0 0 1 487.9056 408.8898 Tm (2.450,50 TL) Tj T* ET
+BT 1 0 0 1 416.9356 386.8898 Tm (KDV:) Tj T* ET
+BT 1 0 0 1 496.2456 386.8898 Tm (490,10 TL) Tj T* ET
+.086275 .545098 .529412 rg
+n
+321.2756 347.8898 m
+547.2756 347.8898 l
+550.5924 347.8898 553.2756 350.573 553.2756 353.8898 c
+553.2756 376.8898 l
+553.2756 380.2066 550.5924 382.8898 547.2756 382.8898 c
+321.2756 382.8898 l
+317.9588 382.8898 315.2756 380.2066 315.2756 376.8898 c
+315.2756 353.8898 l
+315.2756 350.573 317.9588 347.8898 321.2756 347.8898 c
+h
+f*
+1 1 1 rg
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 329.2756 359.8898 Tm (Genel Toplam: 2.940,60 TL) Tj T* ET
+.380392 .443137 .494118 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 58 Tm (Ornek senaryo: farkli tarih ve tutar bicimlerinde PDF fatura.) Tj T* ET
+.862745 .894118 .913725 RG
+n 48 72 m 547.2756 72 l S
+.380392 .443137 .494118 rg
+BT 1 0 0 1 48 42 Tm (Bu belge yalnizca FisFatura Excel uygulamasini denemek icin uretilmistir.) Tj T* ET
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000361 00000 n 
+0000003728 00000 n 
+0000003769 00000 n 
+0000003876 00000 n 
+trailer
+<<
+/Size 9
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+3988
+%%EOF
